@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quick start — IAMCCS iD2 DSP Controllers 1.3.4</title>
+  <title>Quick start — IAMCCS iD2 DSP Controllers 1.3.5</title>
   <link rel="icon" href="../assets/logos/CCS-Signal.svg" type="image/svg+xml">
   <link rel="stylesheet" href="release.css">
 </head>
@@ -15,7 +15,7 @@
 <li>Windows x64 with a compatible 64-bit VST3 host. The plug-ins use the official Audient Windows driver and iD Control with an attached Audient iD2.</li>
 <li>The controller accepts a device running at 44.1, 48, 88.2 or 96 kHz. The verified hardware reference is iD2 firmware 1.0.0 with Audient Device Manager 2.1.0.</li>
 <li>Extract the release ZIP before copying. Close any DAW using an earlier release. If updating, back up your three current IAMCCS bundles outside the VST3 search path. Copy the three complete <code>.vst3</code> folders in <code>VST3</code> to <code>C:\Program Files\Common Files\VST3</code>. Preserve each folder's <code>Contents</code> layout.</li>
-<li>The ZIP includes <code>SHA256SUMS.txt</code> for every payload file. Compare the ZIP checksum from the official release page with PowerShell <code>Get-FileHash -Algorithm SHA256 -LiteralPath 'IAMCCS-iD2-DSP-Controllers-1.3.4-win-x64.zip'</code> before extracting.</li>
+<li>The ZIP includes <code>SHA256SUMS.txt</code> for every payload file. Compare the ZIP checksum from the official release page with PowerShell <code>Get-FileHash -Algorithm SHA256 -LiteralPath 'IAMCCS-iD2-DSP-Controllers-1.3.5-win-x64.zip'</code> before extracting.</li>
 <li>Open Ableton Live. Enable <strong>Use VST3 Plug-In System Folders</strong> in <strong>Settings → Plug-Ins</strong>, then select <strong>Rescan</strong>. Search <code>IAMCCS_iD2_DSP</code> in the browser. <a href="https://help.ableton.com/hc/en-us/articles/209071729-Using-VST-plug-ins-on-Windows">Ableton's Windows VST installation guide</a></li>
 </ul>
 <h2>Try EQ and compression</h2>
@@ -67,7 +67,7 @@
 </tr>
 </tbody>
 </table>
-<p>Closing an editor or switching tracks leaves the hardware state in place. Reopening a saved Set restores the controller instance with write access inactive. Explicit hardware deactivation is a separate action. To remove the plug-ins, close the host and move the three IAMCCS bundles out of its scan path. Restore a backed-up bundle set to return to the previous version, then rescan.</p>
+<p>Closing only the editor or selecting another track keeps monitoring active. Version 1.3.5 switches off the owning instance's DSP when the plug-in is unloaded during normal project or DAW shutdown. Reopening a saved Set remains read-only. See <a href="../docs/DSP-LIFECYCLE.md">DSP lifecycle</a> for ownership handoff and crash limits. To remove the plug-ins, close the host and move the three IAMCCS bundles out of its scan path. Restore a backed-up bundle set to return to the previous version, then rescan.</p>
   </main>
   <footer class="frame">Carmine Cristallo Scalzi (IAMCCS) · 2026</footer>
 </body>

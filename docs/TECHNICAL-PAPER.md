@@ -1,5 +1,7 @@
 # Hardware control inside a DAW
 
+> This is the 1.3.4 architecture reference. Version 1.3.5 changes owning-instance shutdown; see [DSP lifecycle](DSP-LIFECYCLE.md). The archived 1.3.4 PDF retains its original scope.
+
 **IAMCCS iD2 DSP Controllers · Technical paper · Release 1.3.4**<br>
 Carmine Cristallo Scalzi (IAMCCS) · IAMCCS Audio Research · 9 December 2026
 

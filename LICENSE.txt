@@ -1,8 +1,8 @@
 IAMCCS iD2 DSP Controllers — Official-Channel Freeware License
-Release 1.3.4
+Release 1.3.5
 Copyright (c) 2026 Carmine Cristallo Scalzi (IAMCCS)
 
-These terms take effect when IAMCCS publishes version 1.3.4 at the official
+These terms take effect when IAMCCS publishes version 1.3.5 at the official
 release page below.
 
 1. Scope. These terms apply to IAMCCS's original portions of the three
@@ -39,4 +39,4 @@ mandatory consumer rights, lawful exceptions or liability that cannot legally
 be excluded.
 
 Official release page
-https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.4
+https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.5

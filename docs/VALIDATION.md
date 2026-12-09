@@ -1,5 +1,22 @@
 # Validation record
 
+**Release 1.3.5 · 9 December 2026 · Windows x64**
+
+| Check | Result |
+| --- | --- |
+| Release build | Three Windows x64 VST3 bundles, same class identities |
+| Steinberg validator | 47 passed per module; 141 passed, zero failed |
+| Parameter mapping | CTest `id2-mapping-and-parameters` passed |
+| Real iD2 worker lifecycle | 15 cases passed; teardown OFF, handoff preservation, unowned-effect isolation and parameter retention |
+| Real VST3 integration | EQ, Compressor and Reverb passed editor, handoff and unload checks |
+| Device restoration after QA | Original parameters and raw USB state restored |
+
+The 1.3.5 lifecycle changes and remaining limits are described in [DSP lifecycle](DSP-LIFECYCLE.md). The editor artwork is unchanged from the verified 1.3.4 rack layout below. Fresh full-session Ableton/REAPER close, forced host termination and physical listening were not part of this test run.
+
+---
+
+# Historical 1.3.4 validation
+
 **Release 1.3.4 · 9 December 2026 · Windows x64**
 
 | Check | Evidence | Result |

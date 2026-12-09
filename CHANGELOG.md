@@ -1,5 +1,14 @@
 # Release notes
 
+## 1.3.5 · 2026-12-09
+
+- Fixed hardware DSP remaining enabled after an activated VST3 is unloaded during normal project/DAW shutdown. Cleanup runs before releasing the owning hardware mutex.
+- Changing the physical input or releasing control disables the old target enabled by that instance. Read-only instances do not disable effects they did not activate.
+- Closing only an editor keeps the hardware active. Ownership transfers do not bypass processing, and a former owner's unload cannot disable its successor.
+- Parameters, Record FX, plug-in class identities and the pass-through audio path are preserved.
+- Verified with 15 live-device lifecycle cases, the three VST3 editor/ownership integration tests, the mapping self-test and 141 Steinberg validator tests. Forced host termination and device-unavailable cleanup are outside the normal teardown guarantee.
+
+
 ## 1.3.4 · 2026-12-09
 
 ### Editors
