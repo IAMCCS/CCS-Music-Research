@@ -6,6 +6,8 @@
 
 Version **1.3.4** contains three independently loadable Windows x64 VST3 controllers for the Audient iD2. They bring hardware EQ, compression and monitor reverb controls into the DAW while the iD2 handles the processing.
 
+[**Download free · Windows x64**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.3.4/IAMCCS-iD2-DSP-Controllers-1.3.4-win-x64.zip) · [Release notes and SHA-256](https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.4)
+
 | Controller | Hardware target | What you hear |
 | --- | --- | --- |
 | `IAMCCS_iD2_DSP-eq` | Four-band EQ on physical input 1 or 2 | EQ in input monitoring, and on a new recording if Record FX is enabled in iD Control |
@@ -38,4 +40,14 @@ The EQ, compressor and reverb editors share symmetrical exterior rack rails. All
 
 **IAMCCS iD2 DSP Controllers by Carmine Cristallo Scalzi (IAMCCS).** Attribution is for the controllers and their artwork. Musicians retain authorship and control of the work they make with these tools.
 
-[Official-channel freeware terms](LICENSE.txt) · [Third-party notices](THIRD-PARTY-NOTICES.md) · [Official IAMCCS music page](https://carminecristalloscalzi.com/music.html)
+[Official-channel freeware terms](LICENSE.txt) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+
+## Carmine Cristallo Scalzi · IAMCCS
+
+Carmine's generative cinema research explores direction, audiovisual continuity and editorial workflows through tools built for film production.
+
+- [Official website](https://carminecristalloscalzi.com/)
+- [AI Cinema and generative research](https://carminecristalloscalzi.com/ai.html)
+- [Film work](https://carminecristalloscalzi.com/cinema.html)
+- [Music](https://carminecristalloscalzi.com/music.html)
+- [IAMCCS on Patreon](https://www.patreon.com/IAMCCS)
