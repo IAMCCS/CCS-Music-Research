@@ -1,0 +1,42 @@
+IAMCCS iD2 DSP Controllers — Official-Channel Freeware License
+Release 1.3.4
+Copyright (c) 2026 Carmine Cristallo Scalzi (IAMCCS)
+
+These terms take effect when IAMCCS publishes version 1.3.4 at the official
+release page below.
+
+1. Scope. These terms apply to IAMCCS's original portions of the three
+Windows VST3 controller binaries and accompanying original documentation and
+artwork in the public package. Third-party components retain their respective
+licences. No additional restriction is imposed on those components.
+
+2. Use. Anyone obtaining the package from an authorised source may install and run it without a licence fee for
+personal or commercial music production, performance and recording. They
+may make private backup copies and retain the notices.
+
+3. Distribution. The original IAMCCS binaries and standalone brand assets
+may be publicly distributed only by IAMCCS or with its written permission.
+Share the official release link. Rehosting, mirroring, reselling or repackaging
+the original IAMCCS material for redistribution requires written permission.
+
+4. Attribution. Keep the included author and copyright notices intact.
+The author permits reproduction of a release screenshot in a tutorial,
+review or demonstration about the controllers, if it appears with the credit
+“IAMCCS iD2 DSP Controllers by Carmine Cristallo Scalzi (IAMCCS)” and
+a link to the official release page where the format permits links.
+This permission does not cover redistribution of the complete artwork pack.
+It does not restrict lawful quotation or independent reporting. Music and
+recordings made with the controllers need no credit and remain subject to the
+creator's own rights and obligations.
+
+5. Third-party rights. The bundled notices govern their respective third-party
+components and are preserved. No trademark permission or claim of
+endorsement is implied.
+
+6. Warranty and liability. To the extent permitted by applicable law, the
+software is provided as is, without warranties. Nothing in these terms limits
+mandatory consumer rights, lawful exceptions or liability that cannot legally
+be excluded.
+
+Official release page
+https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.4
