@@ -1,5 +1,15 @@
 # Validation record
 
+## Collection 1.4.0 · Windows x64
+
+The six software VST3s report version 0.2.1. The iD2 binaries are the unchanged 1.3.5 release.
+
+- The Steinberg validator passed 47 tests per software module, 282 in total. The six native editors opened and passed parameter and saved-state checks in a test host.
+- The BRUMA model switched among all 24 patches while holding 32 notes at 44.1, 48 and 96 kHz. A 48 kHz stereo test-host render of each preset and the CUT phrase matched the corresponding 0.2.1 development renders byte for byte.
+- CUT emitted eight note-on and eight note-off events on the demo phrase. The file tests included malformed MIDI and the 4096-note limit.
+- Test-host results do not guarantee compatibility with every host, MIDI setup or audio driver. The software processors require single-precision stereo processing. The release has not been tested end to end on every DAW or with every buffer size.
+
+
 **Release 1.3.5 · 9 December 2026 · Windows x64**
 
 | Check | Result |

@@ -45,3 +45,7 @@ footer { border-top: 1px solid var(--line); padding: 1.35rem 0; margin-top: 2rem
   article + article { border-left: 0; border-top: 1px solid var(--line); }
   .guide th, .guide td { padding: .45rem .33rem; }
 }
+
+.software article { display:flex; flex-direction:column; gap:.75rem; min-width:0; border:1px solid var(--line); }
+.software article p { margin:0 0 auto; }
+.software img { display:block; width:100%; height:auto; }

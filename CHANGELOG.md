@@ -1,5 +1,13 @@
 # Release notes
 
+## 1.4.0 · 2026-12-15
+
+- Added BRUMA, a 32-voice instrument with 24 presets, and CUT for reshaping MIDI phrases to picture.
+- Added SEAM, HUSH, ORBIT and RECALL for stereo audio tracks.
+- Added single-device downloads, a software pack and a complete collection with the unchanged 1.3.5 iD2 controllers.
+- Applied the same Official-Channel Freeware License to all nine devices. Third-party notices remain in effect.
+- The six new software plug-ins report version 0.2.1. Existing project identifiers are unchanged.
+
 ## 1.3.5 · 2026-12-09
 
 - Fixed hardware DSP remaining enabled after an activated VST3 is unloaded during normal project/DAW shutdown. Cleanup runs before releasing the owning hardware mutex.

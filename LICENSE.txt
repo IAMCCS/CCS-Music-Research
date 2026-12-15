@@ -1,13 +1,14 @@
-IAMCCS iD2 DSP Controllers — Official-Channel Freeware License
-Release 1.3.5
+IAMCCS Music Plug-ins — Official-Channel Freeware License
+Release 1.4.0
 Copyright (c) 2026 Carmine Cristallo Scalzi (IAMCCS)
 
-These terms take effect when IAMCCS publishes version 1.3.5 at the official
+These terms take effect when IAMCCS publishes version 1.4.0 at the official
 release page below.
 
-1. Scope. These terms apply to IAMCCS's original portions of the three
-Windows VST3 controller binaries and accompanying original documentation and
-artwork in the public package. Third-party components retain their respective
+1. Scope. These terms apply to IAMCCS's original portions of the Windows
+VST3 binaries for BRUMA, CUT, SEAM, HUSH, ORBIT, RECALL and the iD2 DSP
+Controllers (EQ, Compressor and Reverb), and accompanying original
+documentation and artwork in the public packages. Third-party components retain their respective
 licences. No additional restriction is imposed on those components.
 
 2. Use. Anyone obtaining the package from an authorised source may install and run it without a licence fee for
@@ -21,12 +22,11 @@ the original IAMCCS material for redistribution requires written permission.
 
 4. Attribution. Keep the included author and copyright notices intact.
 The author permits reproduction of a release screenshot in a tutorial,
-review or demonstration about the controllers, if it appears with the credit
-“IAMCCS iD2 DSP Controllers by Carmine Cristallo Scalzi (IAMCCS)” and
-a link to the official release page where the format permits links.
+review or demonstration about the plug-ins, if it appears with the credit
+“IAMCCS [product name] by Carmine Cristallo Scalzi (IAMCCS)” (substitute the name of the featured product) and a link to the official release page where the format permits links.
 This permission does not cover redistribution of the complete artwork pack.
 It does not restrict lawful quotation or independent reporting. Music and
-recordings made with the controllers need no credit and remain subject to the
+recordings made with the plug-ins need no credit and remain subject to the
 creator's own rights and obligations.
 
 5. Third-party rights. The bundled notices govern their respective third-party
@@ -39,4 +39,4 @@ mandatory consumer rights, lawful exceptions or liability that cannot legally
 be excluded.
 
 Official release page
-https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.5
+https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.4.0
