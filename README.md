@@ -6,9 +6,11 @@ By [Carmine Cristallo Scalzi](https://carminecristalloscalzi.com/music.html) · 
 
 [**Download BRUMA**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-BRUMA-1.4.0-win-x64.zip) · [Six software plug-ins](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Software-1.4.0-win-x64.zip) · [All nine VST3s](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Collection-1.4.0-win-x64.zip) · [Release notes and checksums](https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.4.0)
 
+[BRUMA](#bruma--polyphonic-texture-synthesizer) · [CUT](#cut--midi-timing-for-film) · [SEAM](#seam--vocal-take-matching) · [HUSH](#hush--timed-fades) · [ORBIT](#orbit--stereo-motion) · [RECALL](#recall--rolling-audio-capture) · [iD2 EQ](#id2-eq) · [iD2 Compressor](#id2-compressor) · [iD2 Reverb](#id2-reverb)
+
 ## BRUMA · Polyphonic texture synthesizer
 
-![BRUMA with Neon 84, five texture faders, a waveform and an editable envelope](assets/screenshots/BRUMA.png)
+[![IAMCCS BRUMA with Neon 84, five texture faders, a waveform and an editable envelope](assets/screenshots/BRUMA.png)](assets/screenshots/BRUMA.png)
 
 Load **IAMCCS BRUMA** on a MIDI track. Play a chord or press **CHORD** for a twelve-second audition. Click the preset name to open the bank. Start with **Neon 84** for a wide, detuned pad, **Cathedral Air** for a choir-like texture or **Velluto** for a softer foundation.
 
@@ -22,14 +24,45 @@ Load **IAMCCS BRUMA** on a MIDI track. Play a chord or press **CHORD** for a twe
 
 These six run in a compatible DAW without an Audient interface. The collection version is 1.4.0. The software binaries report 0.2.1 and the iD2 controllers report 1.3.5.
 
-| Download | Use | Interface |
-| --- | --- | --- |
-| [**BRUMA**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-BRUMA-1.4.0-win-x64.zip) | Hold a chord and move between detuned strings, soft brass and shifting vocal textures. Edit the envelope directly on the display. | [View BRUMA](assets/screenshots/BRUMA.png) |
-| [**CUT**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-CUT-1.4.0-win-x64.zip) | Fit a phrase to a picture edit. Pin the passages you want to keep, redistribute time and export the edited notes or a tempo map. | [View CUT](assets/screenshots/CUT.png) |
-| [**SEAM**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-SEAM-1.4.0-win-x64.zip) | Capture levels on both sides of a vocal pickup and match the new take by ear with a suggested gain adjustment. | [View SEAM](assets/screenshots/SEAM.png) |
-| [**HUSH**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-HUSH-1.4.0-win-x64.zip) | Draw a fade, a hold and a return around a cue to make room for a breath, a line of dialogue or a cut. | [View HUSH](assets/screenshots/HUSH.png) |
-| [**ORBIT**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-ORBIT-1.4.0-win-x64.zip) | Draw a path across eight pan points. Shape the sense of distance with filtering and reflections. | [View ORBIT](assets/screenshots/ORBIT.png) |
-| [**RECALL**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-RECALL-1.4.0-win-x64.zip) | Enable capture before you play. Freeze the last 30 seconds, select the passage you want and save it as a stereo WAV. | [View RECALL](assets/screenshots/RECALL.png) |
+### CUT · MIDI timing for film
+
+Pin the parts of a phrase that should keep their timing. Enter the change in frames, preview the new ending and export either the edited notes or a tempo map.
+
+[![IAMCCS CUT · MIDI phrase editor with pinned regions and timing controls](assets/screenshots/CUT.png)](assets/screenshots/CUT.png)
+
+[Download CUT for Windows x64](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-CUT-1.4.0-win-x64.zip)
+
+### SEAM · Vocal take matching
+
+Capture the levels on either side of a vocal pickup. Sing the replacement and use **Match Level** as a starting point for matching the new take by ear.
+
+[![IAMCCS SEAM · Reference levels and gain controls for matching vocal pickups](assets/screenshots/SEAM.png)](assets/screenshots/SEAM.png)
+
+[Download SEAM for Windows x64](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-SEAM-1.4.0-win-x64.zip)
+
+### HUSH · Timed fades
+
+Draw a fade, a hold and a return around a cue to make room for a breath, a line of dialogue or a cut.
+
+[![IAMCCS HUSH · Editable fade, hold and return curve](assets/screenshots/HUSH.png)](assets/screenshots/HUSH.png)
+
+[Download HUSH for Windows x64](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-HUSH-1.4.0-win-x64.zip)
+
+### ORBIT · Stereo motion
+
+Draw a path across eight pan points. Shape the sense of distance with filtering and reflections.
+
+[![IAMCCS ORBIT · Stereo path editor with pan and distance controls](assets/screenshots/ORBIT.png)](assets/screenshots/ORBIT.png)
+
+[Download ORBIT for Windows x64](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-ORBIT-1.4.0-win-x64.zip)
+
+### RECALL · Rolling audio capture
+
+Enable capture before you play. Freeze the last 30 seconds, select the passage you want and save it as a stereo WAV.
+
+[![IAMCCS RECALL · Waveform and selection controls for saving a take](assets/screenshots/RECALL.png)](assets/screenshots/RECALL.png)
+
+[Download RECALL for Windows x64](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-RECALL-1.4.0-win-x64.zip)
 
 ### Install on Windows
 
@@ -41,21 +74,38 @@ These six run in a compatible DAW without an Audient interface. The collection v
 
 ## Audient iD2 DSP Controllers
 
-![IAMCCS iD2 DSP Controllers 1.3.5 — EQ, Compressor and Reverb](assets/iamccs-id2-dsp-controllers-1.3.4.gif)
-
 **Before the signal, the gesture.**
 
 Version **1.3.5** contains three independently loadable Windows x64 VST3 controllers for the Audient iD2. They bring hardware EQ, compression and monitor reverb controls into the DAW while the iD2 handles the processing.
 
 [**Download free · Windows x64**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.3.5/IAMCCS-iD2-DSP-Controllers-1.3.5-win-x64.zip) · [Release notes and SHA-256](https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.3.5)
 
-| Controller | Hardware target | What you hear |
-| --- | --- | --- |
-| `IAMCCS_iD2_DSP-eq` | Four-band EQ on physical input 1 or 2 | EQ in input monitoring, and on a new recording if Record FX is enabled in iD Control |
-| `IAMCCS_iD2_DSP-comp` | Compressor on physical input 1 or 2 | Dynamics processing on the same input paths |
-| `IAMCCS_iD2_DSP-Rev` | Shared Comfort Reverb and physical-input sends | Reverb in the hardware monitor mix |
+### iD2 EQ
+
+`IAMCCS_iD2_DSP-eq` · Shape the tone of physical input 1 or 2 with four bands of EQ. Hear the result in the hardware monitor mix. Enable **Record FX** in iD Control to print the EQ into a new take.
+
+[![IAMCCS iD2 EQ · Four-band hardware equalizer](assets/screenshots/eq.png)](assets/screenshots/eq.png)
+
+### iD2 Compressor
+
+`IAMCCS_iD2_DSP-comp` · Control the dynamics of physical input 1 or 2. Use **Record FX** in iD Control if you want to record the compression as part of the take.
+
+[![IAMCCS iD2 Compressor · Input compressor and gain reduction meter](assets/screenshots/comp.png)](assets/screenshots/comp.png)
+
+### iD2 Reverb
+
+`IAMCCS_iD2_DSP-Rev` · Set the send for each physical input and shape the shared Comfort Reverb. The reverb stays in the hardware monitor mix.
+
+[![IAMCCS iD2 Reverb · Shared monitor reverb and physical input sends](assets/screenshots/Rev.png)](assets/screenshots/Rev.png)
 
 **The audio in a VST3 insert passes through unchanged.** Use a physical iD2 input to hear the hardware effects. A clip, a virtual instrument, an existing recording and an offline render do not pass through these hardware blocks.
+
+<details>
+<summary>Watch the three interfaces in motion</summary>
+
+![IAMCCS iD2 EQ, Compressor and Reverb](assets/iamccs-id2-dsp-controllers-1.3.4.gif)
+
+</details>
 
 ### Set up the iD2 controllers
 
