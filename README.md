@@ -6,7 +6,19 @@ By [Carmine Cristallo Scalzi](https://carminecristalloscalzi.com/music.html) · 
 
 [**Download BRUMA**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-BRUMA-1.4.0-win-x64.zip) · [Six software plug-ins](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Software-1.4.0-win-x64.zip) · [All nine VST3s](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Collection-1.4.0-win-x64.zip) · [Release notes and checksums](https://github.com/IAMCCS/CCS-Music-Research/releases/tag/v1.4.0)
 
-[BRUMA](#bruma--polyphonic-texture-synthesizer) · [CUT](#cut--midi-timing-for-film) · [SEAM](#seam--vocal-take-matching) · [HUSH](#hush--timed-fades) · [ORBIT](#orbit--stereo-motion) · [RECALL](#recall--rolling-audio-capture) · [iD2 EQ](#id2-eq) · [iD2 Compressor](#id2-compressor) · [iD2 Reverb](#id2-reverb)
+[PELLE](#pelle--acoustic-and-hybrid-drums) · [BRUMA](#bruma--polyphonic-texture-synthesizer) · [CUT](#cut--midi-timing-for-film) · [SEAM](#seam--vocal-take-matching) · [HUSH](#hush--timed-fades) · [ORBIT](#orbit--stereo-motion) · [RECALL](#recall--rolling-audio-capture) · [iD2 EQ](#id2-eq) · [iD2 Compressor](#id2-compressor) · [iD2 Reverb](#id2-reverb)
+
+## PELLE · Acoustic and hybrid drums
+
+[![IAMCCS PELLE in the Synth Pop bank with a green drum kit, ten visible mixer strips, stereo meters and a MIDI keyboard](assets/screenshots/PELLE.png)](assets/screenshots/PELLE.png)
+
+**New standalone release · Windows x64 VST3.** PELLE includes 72 presets drawn from 463 acoustic strikes across 35 articulations. Start with **Honey Tape** for soft pop, **Deep Brass** for a darker full kit, **Gate 84** for gated room sound or **Neon Pulse** for synth pop.
+
+Load it on a MIDI track. Click the preset name to switch banks. In **Edit**, the **Human** mode varies the struck samples and timbre at the played velocity, with alternate stick positions on supported cymbals. **Mixer** offers EQ, compression, saturation, gating and limiting, with 13 auxiliary stereo taps for DAW routing.
+
+[**Download PELLE 0.3.0**](https://github.com/IAMCCS/CCS-Music-Research/releases/download/pelle-v0.3.0/IAMCCS-PELLE-0.3.0-win-x64.zip) · [Listen to six kits](https://github.com/IAMCCS/CCS-Music-Research/releases/download/pelle-v0.3.0/PELLE-Preview.wav) · [Fixed vs Human](https://github.com/IAMCCS/CCS-Music-Research/releases/download/pelle-v0.3.0/PELLE-Fixed-vs-Human.wav) · [Mixer screenshot](assets/screenshots/PELLE-mixer.png) · [Release notes](https://github.com/IAMCCS/CCS-Music-Research/releases/tag/pelle-v0.3.0)
+
+The complete VST3 folder includes the DRSKit sample bank and its [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) credits. PELLE's original instrument and artwork are distributed under the IAMCCS Official-Channel Freeware License included in the download.
 
 ## BRUMA · Polyphonic texture synthesizer
 
