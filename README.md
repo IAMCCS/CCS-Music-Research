@@ -1,6 +1,6 @@
 # IAMCCS Music Research
 
-**Free VST3 instruments, effects and hardware controllers for Windows x64**
+**Free VST3 instruments and effects for Windows x64 and macOS · iD2 hardware controllers for Windows x64**
 
 By [Carmine Cristallo Scalzi](https://carminecristalloscalzi.com/music.html) · Collection 1.4.0
 
@@ -8,11 +8,19 @@ By [Carmine Cristallo Scalzi](https://carminecristalloscalzi.com/music.html) · 
 
 [PELLE](#pelle--acoustic-and-hybrid-drums) · [BRUMA](#bruma--polyphonic-texture-synthesizer) · [CUT](#cut--midi-timing-for-film) · [SEAM](#seam--vocal-take-matching) · [HUSH](#hush--timed-fades) · [ORBIT](#orbit--stereo-motion) · [RECALL](#recall--rolling-audio-capture) · [iD2 EQ](#id2-eq) · [iD2 Compressor](#id2-compressor) · [iD2 Reverb](#id2-reverb)
 
+## macOS Universal 2 preview
+
+[Download BRUMA, CUT, SEAM, HUSH, ORBIT and RECALL for macOS](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Software-1.4.0-macos-universal.zip) · [SHA-256](https://github.com/IAMCCS/CCS-Music-Research/releases/download/v1.4.0/IAMCCS-Software-1.4.0-macos-universal.zip.sha256)
+
+[Download PELLE for macOS](https://github.com/IAMCCS/CCS-Music-Research/releases/download/pelle-v0.3.0/IAMCCS-PELLE-0.3.0-macos-universal.zip) · [SHA-256](https://github.com/IAMCCS/CCS-Music-Research/releases/download/pelle-v0.3.0/IAMCCS-PELLE-0.3.0-macos-universal.zip.sha256)
+
+Each VST3 bundle includes Intel x86_64 and Apple Silicon arm64. The minimum target is macOS 12. The bundles are ad hoc signed. Developer ID signing, notarization and testing in commercial DAWs are pending. Extract the package and see its installation notes. The iD2 hardware controllers are available for Windows x64.
+
 ## PELLE · Acoustic and hybrid drums
 
 [![IAMCCS PELLE in the Synth Pop bank with a green drum kit, ten visible mixer strips, stereo meters and a MIDI keyboard](assets/screenshots/PELLE.png)](assets/screenshots/PELLE.png)
 
-**New standalone release · Windows x64 VST3.** PELLE includes 72 presets drawn from 463 acoustic strikes across 35 articulations. Start with **Honey Tape** for soft pop, **Deep Brass** for a darker full kit, **Gate 84** for gated room sound or **Neon Pulse** for synth pop.
+**Standalone release · Windows x64 and macOS Universal 2 VST3.** PELLE includes 72 presets drawn from 463 acoustic strikes across 35 articulations. Start with **Honey Tape** for soft pop, **Deep Brass** for a darker full kit, **Gate 84** for gated room sound or **Neon Pulse** for synth pop.
 
 Load it on a MIDI track. Click the preset name to switch banks. In **Edit**, the **Human** mode varies the struck samples and timbre at the played velocity, with alternate stick positions on supported cymbals. **Mixer** offers EQ, compression, saturation, gating and limiting, with 13 auxiliary stereo taps for DAW routing.
 
